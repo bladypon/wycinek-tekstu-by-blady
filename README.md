@@ -8,6 +8,8 @@ Wtyczka do przeglądarki Google Chrome (oraz Brave, Edge, Opera), która kopiuje
 * Tworzy skrót w menu kontekstowym przeglądarki.
 * Przejrzysty interfejs menu.
 
+  *<img width="390" height="521" alt="image" src="https://github.com/user-attachments/assets/2fd0c089-a6bd-4249-85c4-a173d9af8aac" />
+
 ## Jak zainstalować wtyczkę w Chrome?
 1. Pobierz repozytorium (zielony przycisk **Code** -> **Download ZIP**) lub pobierz gotową paczkę z zakładki **Releases** i rozpakuj folder na dysku.
 2. Otwórz w przeglądarce adres: `chrome://extensions/`
